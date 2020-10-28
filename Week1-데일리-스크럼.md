@@ -1,5 +1,5 @@
 # 1028 (수)
-## 내일은 스벅에서 만나요
+## 내일은 스벅에서 만나요 ☕ 
 <a href="https://imgur.com/fE5yAdW"><img src="https://i.imgur.com/fE5yAdW.png" title="source: imgur.com" width="50%"/></a>
 
 ## J075 박상신
