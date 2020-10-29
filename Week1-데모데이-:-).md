@@ -1,23 +1,27 @@
 # THE ISSUE CRACKER
-> 네이버 부스트캠프 5기, 팀프로젝트  
+> 네이버 부스트캠프 5기, 팀프로젝트
 > 이슈 트래커 웹 애플리케이션
 
 ### 배포주소 : http://issue20.kro.kr
 
-<p align: center>
-<a href="https://imgur.com/Fxwql7D"><img src="https://i.imgur.com/Fxwql7D.png" title="source: imgur.com"  width="300px" /></a>
-</p>
 
-### TEAM 20 👪 
-* 🚑 ‍J060 김해람 @ramram1048
-* 👨‍ J075 박상신 @pkiop
-* 👩‍ J089 박지홍 @hongzzi
-* ‍🎉 J160 이지우 @leejiwoo2002
+<a href="https://imgur.com/Fxwql7D"><img src="https://i.imgur.com/Fxwql7D.png" title="source: imgur.com"  width="300px" /></a>
+
+
+### CRACKERs :cookie:
+* 🚑 ‍J060 김해람 [@ramram1048](https://github.com/ramram1048)
+* 👨‍ J075 박상신 [@pkiop](https://github.com/pkiop)
+* 👩‍ J089 박지홍 [@hongzzi](https://github.com/hongzzi)
+* ‍🎉 J160 이지우 [@leejiwoo2002](https://github.com/leejiwoo2002)
+
+  
+ <br>
 
 ## 팀 그라운드
 
 ### 목표
-기능완성보다 함께 성장하는 과정에 중점!
+기능완성보다 함께 성장하는 과정에 중점!  
+지식편차가 있으니 짝프로그래밍으로 학습과 개발을 동시에 진행해보기로 합니다.
 
 ### 전체적인 task 관리
 ![](https://i.imgur.com/Z1VEUhZ.png)
@@ -63,6 +67,8 @@
 ## 우리들의 일지
 
 ### 월
+> 만나서 반갑습니다! 서로에 대해 알아가는 시간 :sunflower: 
+- 아이스 브레이킹
 - 팀 그라운드 룰 지정
 - backlog 작성
 - 기획서 분석
@@ -77,6 +83,7 @@
     - 시퀄라이즈 모델 작성
 
 ### 수
+- 멋진 팀 이름과 로고가 순식간에 만들어졌다...😲
 - FE
     - 로그인 프론트 페이지 구현
     - React Router 적용 _ 짝프로그래밍
@@ -86,13 +93,29 @@
 
 
 ### 목
+> 수원 망포에서 모같코 ! :coffee: 
+
+<a href="https://imgur.com/kmOxJ7b"><img src="https://i.imgur.com/kmOxJ7b.jpg" title="source: imgur.com" width="300px"/></a>
+
 - DevOps
     - Develop Branch 빌드 테스트 설정
     - 배포 및 코드 프리징
 - FE
     - 로그인 프론트 페이지 개선
     - Prop-types 적용
-    - Styled-component 글로벌 세팅
+    - Styled-component 글로벌, ThemeProvider 세팅
     - Common Components 작성 (Button) _ 짝프로그래밍
     - JWT Cookie 분석 후 Auth 체크 로직 완성
+    - Issue 페이지 개발 시작
 - BE
+
+## 주요 개발 리소스
+
+- VSCode
+  - Eslint extension
+  - markdownlint extension
+  - Live Share extension
+- GitHub Actions
+  - 자동 배포
+  - PR 및 develop branch의 빌드 가능성 확인
+- Zoom + 그림판
