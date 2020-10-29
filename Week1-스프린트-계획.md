@@ -37,9 +37,9 @@
 - User
     - id
     - username
-    - pw (저는필요없다고봅니다.)
+    - password
     - salt
-    - 프로필사진주소??
+    - profilePictureURL
 - Issue
     - FK
         - Author (1:N)
