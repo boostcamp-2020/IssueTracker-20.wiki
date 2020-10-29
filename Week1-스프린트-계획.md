@@ -31,6 +31,9 @@
 ## 설계
 
 ### DB 스키마
+
+![image](https://user-images.githubusercontent.com/34783156/97530131-c99a9d80-19f4-11eb-8faf-a39448cef950.png)
+
 - User
     - id
     - username
