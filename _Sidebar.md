@@ -12,6 +12,6 @@
 
 ### 💻 DEMO
 
-[Week1 데모데이](https://github.com/boostcamp-2020/IssueTracker-20/wiki/Week1-%EB%8D%B0%EB%AA%A8%EB%8D%B0%EC%9D%B4-:-)
+[Week1 데모데이](https://github.com/boostcamp-2020/IssueTracker-20/wiki/Week1-%EB%8D%B0%EB%AA%A8%EB%8D%B0%EC%9D%B4)
 
 [페이지 동작 예시](https://github.com/boostcamp-2020/IssueTracker-20/wiki/%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%8F%99%EC%9E%91-%EC%98%88%EC%8B%9C)
