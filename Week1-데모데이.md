@@ -47,6 +47,9 @@
 13. 다음 작업을 찾아갑시다~🏃‍♂️
 
 ### branch 관리
+
+![](https://i.imgur.com/JiROhuu.png)
+
 - master: 배포가 진행되는 branch. develop에서 master로 merge되면
   GitHub Actions를 통해 자동으로 서버에 배포된다.
 - develop: 작업한 내역을 중간 취합하는 branch.
