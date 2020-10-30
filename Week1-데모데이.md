@@ -11,7 +11,7 @@
 ### CRACKERs :cookie:
 * 🚑 ‍J060 김해람 [@ramram1048](https://github.com/ramram1048)
 * 👨‍ J075 박상신 [@pkiop](https://github.com/pkiop)
-* 👩‍ J089 박지홍 [@hongzzi](https://github.com/hongzzi)
+* 🐹 J089 박지홍 [@hongzzi](https://github.com/hongzzi)
 * ‍🎉 J160 이지우 [@leejiwoo2002](https://github.com/leejiwoo2002)
 
   
