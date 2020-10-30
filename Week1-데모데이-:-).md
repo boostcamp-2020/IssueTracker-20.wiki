@@ -65,6 +65,8 @@
 3. 작업이 완성되면 담당자가 PR을 생성한다. 
    모든 멤버들이 리뷰하고 Approve하면 담당자가 merge한다.
    merge가 완료되면 연결된 issue가 자동으로 close되면서 `Done` column으로 옮겨진다.
+* Week1 활동
+![](https://i.imgur.com/p1L2Eoj.png)
 
 ## 우리들의 일지
 
