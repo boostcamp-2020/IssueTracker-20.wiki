@@ -61,8 +61,9 @@
 
 1. 생성된 issue들은 자동으로 project의 `To Do` column에 배치된다.
 2. 작업을 시작하기로 하면 담당자가 해당 issue를 `In Progress` column에 수동으로 옮기고 자기 자신을 assignee에 지정
-3. 작업이 완성되면 담당자가 PR을 merge하고 `Done` column에 수동으로 옮긴다.
-4. 작업한 내용이 배포되면 `Done`에 있던 issue들이 자동으로 close되면서 `Produced` column으로 옮겨진다.
+3. 작업이 완성되면 담당자가 PR을 생성한다. 
+   모든 멤버들이 리뷰하고 Approve하면 담당자가 merge한다.
+   merge가 완료되면 연결된 issue가 자동으로 close되면서 `Done` column으로 옮겨진다.
 
 ## 우리들의 일지
 
