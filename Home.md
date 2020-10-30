@@ -1,6 +1,6 @@
 # IssueTracker - Group 20
 
-<center><a href="https://imgur.com/Fxwql7D"><img src="https://i.imgur.com/Fxwql7D.png" title="source: imgur.com"  width="50%" /></a><center>
+<a href="https://imgur.com/Fxwql7D"><img src="https://i.imgur.com/Fxwql7D.png" title="source: imgur.com"  width="50%" /></a>
 <p align="middle">
 <!-- tag -->
   <a href="https://github.com/boostcamp-2020/IssueTracker-20/releases" target="_blank">
