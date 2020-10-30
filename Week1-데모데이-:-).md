@@ -24,11 +24,12 @@
 지식편차가 있으니 짝프로그래밍으로 학습과 개발을 동시에 진행해보기로 합니다.
 
 ### 전체적인 task 관리
-![](https://i.imgur.com/Z1VEUhZ.png)
 
+![](https://i.imgur.com/YGyI0An.jpg)
 1. 가장 최소 단위의 작업(task)을 하나의 issue로 등록
    - 언제든 할 일거리가 떠오르면 issue를 등록합니다.
 3. 등록된 issue는 project의 `To Do` column에 자동으로 등록됨
+![](https://i.imgur.com/6Bk8M3D.jpg)
 4. 매일 scrum에서 `To Do` column을 보고 각자 작업할 내용 교차확인
    - 자신이 작업하기로 할 내용은 `In Progress` column으로 이동
    - Assignee에 자기 자신을 지정
