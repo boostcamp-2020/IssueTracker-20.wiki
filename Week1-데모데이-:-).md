@@ -42,7 +42,7 @@
    - commit 이력을 참고하면서 Linked Issue에 issue 번호 첨부
 10. 모두의 approve를 받으면 PR을 올린 사람이 merge
     merge한 뒤 남은 branch는 delete한다.
-12. 완료된 issue들을 `Done` column으로 이동
+    - 완료된 issue는 `Done` column으로 자동으로 이동됨
 13. 다음 작업을 찾아갑시다~🏃‍♂️
 
 ### branch 관리
