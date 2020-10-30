@@ -9,3 +9,7 @@
 ### 📜 데일리 스크럼
 
 [Week 1](https://github.com/boostcamp-2020/IssueTracker-20/wiki/Week1-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+
+### 💻 DEMO
+
+https://github.com/boostcamp-2020/IssueTracker-20/wiki/%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%8F%99%EC%9E%91-%EC%98%88%EC%8B%9C
