@@ -21,7 +21,6 @@
   - 기능은 완성못하더라도 조작하기전에 보이는 화면 구성해보기
 
 ## 기능 목록
-// 작성중
 - 로그인
   - 사용자는 github로 로그인 버튼을 클릭한다.
   - github oAuth 페이지로 리다이렉트되면 사용자는 github에 로그인한다.
@@ -41,29 +40,19 @@
     - salt
     - profilePictureURL
 - Issue
-    - FK
-        - Author (1:N)
-            - deletedAt: 
-            - updatedAt: 
-        - Milestone (1:N)
-            - deletedAt: 
-            - updatedAt: 
-        - Assignee (1:N)
-            - deletedAt: 
-            - updatedAt: 
     - title
     - content
-      issue의 첫 comment는 그냥 issue에 포함된것처럼.
+      - issue의 첫 comment는 그냥 issue에 포함된것처럼.
     - isOpened: open/close
-    - authorId: `User`
     - createDate: `date`
     - milestoneId
 - IssueLabel (pivot table)
-    - issueId
-    - labelId
+    - IssueId
+    - LabelId
 - IssueAssignee (pivot table)
-    - issueId
-    - assigneeId (userID로하는게맞나???)
+    - IssueId
+    - AssigneeId 
+      - (userID로하는게맞나???)
 - Label
     - name
     - description(null)
