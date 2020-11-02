@@ -31,7 +31,7 @@
 
 ### DB 스키마
 
-![image](https://user-images.githubusercontent.com/34783156/97652569-083a6180-1aa2-11eb-8932-38071bd2d56c.png)
+![image](https://user-images.githubusercontent.com/34783156/97878725-5a110f00-1d62-11eb-9893-cf39c6d18bb0.png)
 
 - User
     - id
