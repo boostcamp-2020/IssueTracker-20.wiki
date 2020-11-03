@@ -1,8 +1,8 @@
 # 1103 (화) 📆 
+<a href="https://imgur.com/tdVbPgQ"><img src="https://i.imgur.com/tdVbPgQ.png" title="source: imgur.com" width="50%"/></a>
 
 ## 오늘은 🛠️ 
 - 영통역에서 만나요
-<a href="https://imgur.com/tdVbPgQ"><img src="https://i.imgur.com/tdVbPgQ.png" title="source: imgur.com" width="50%"/></a>
 - imgur 서비스의 CORS 에러 해결
 - ISSUE 페이지 레이아웃, 스타일 생성
 
