@@ -1,3 +1,17 @@
+# 1104 (수) 📆 
+## 오늘은 🛠️ 
+- 재사용 사이드바 개발
+- 이슈 목록 페이지 fetch 개발
+- 이슈 작성페이지 글자수 count 함수 개발
+- 백엔드 마무리 작업
+- resource/svgs에 이미지 파일 모아두기
+- @경로 사용하기 위한 리팩토링
+
+## 스크럼 내용 📝 
+|J060 김해람|J075 박상신|J089 박지홍|J160 이지우|
+|:---|:---|:---|:---|
+|백엔드 API 마무리 작업|Issue fetch 목록 표현용 틀 완성|이슈 목록 API <br> 이슈 생성 API<br> 이슈 작성 페이지 틀 완성|404 에러 페이지 생성 <br>이슈 페이지 틀 완성|
+
 # 1103 (화) 📆 
 <a href="https://imgur.com/tdVbPgQ"><img src="https://i.imgur.com/tdVbPgQ.png" title="source: imgur.com" width="50%"/></a>
 
