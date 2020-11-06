@@ -1,3 +1,16 @@
+# 1105 (금) 📆 
+
+## 오늘은 🛠️ 
+- 시나리오 준비
+- 더미 데이터 삽입
+- 배포 및 버그 수정
+
+## 스크럼 내용 📝 
+|J060 김해람|J075 박상신|J089 박지홍|J160 이지우|
+|:---|:---|:---|:---|
+|Label, Milestone 실 DB값 반영 <br> 필터 기능 BE 대응|모달창 Label 컴포넌트 구현 <br> 이슈 목록 페이지 filter state 추가|이슈 상세페이지 데이터 fetch 기능 <br>Comment 구조 변경 예정|Sort 버튼에 fetch 사용하여 값 받아오기 구현|
+
+
 # 1105 (목) 📆 
 <a href="https://imgur.com/tdVbPgQ"><img src="https://i.imgur.com/tdVbPgQ.png" title="source: imgur.com" width="50%"/></a>
 
