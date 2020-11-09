@@ -158,9 +158,9 @@ TL;DR: 이번주는 이슈 관련된 부분들 모두 해소를 목적으로 합
 * `DELETE /labels/:id` [레이블 삭제](#Labels-삭제)
 * -- 
 * `GET /milestones` [마일스톤 목록](#Milestone-목록)
-* `POST /milestones` [마일스톤 추가](#마일스톤-추가)
-* `PATCH /milestones/:id` [마일스톤 수정](#마일스톤-수정)
-* `DELETE /milestones/:id` [마일스톤 삭제](#마일스톤-삭제)
+* `POST /milestones` [마일스톤 추가](#Milestone-추가)
+* `PATCH /milestones/:id` [마일스톤 수정](#Milestone-수정)
+* `DELETE /milestones/:id` [마일스톤 삭제](#Milestone-삭제)
 
 
 ### Issue 작성
